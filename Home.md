@@ -11,4 +11,4 @@ I decided to create this board because of the fact that I saw that people who ar
 By the way, I do this in my spare time so if I find out that a lot of people want these boards I will put more effort and time into them!
 
 
-Here's the wiki: https://github.com/Aquapupper2112/V4-PCB.git
+Here's the files: https://github.com/Aquapupper2112/V4-PCB.git
